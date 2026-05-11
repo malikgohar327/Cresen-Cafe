@@ -1,0 +1,307 @@
+/*Color Variables*/
+:root {
+    --orange: #f5a623;
+    --dark-brown: #1a0a00;
+    --medium-brown: #8B4513;
+    --light-bg: #ffffff;
+    --text-dark: #2c1a00;
+    --text-gray: #777;
+    --white: #ffffff;
+}
+
+* { margin: 0;
+     padding: 0; 
+     box-sizing: border-box;
+     }
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+}
+
+/*Navbar*/
+.navbar {
+    background-color: var(--medium-brown);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    border-bottom: 3px solid var(--dark-brown);
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--orange);
+    display: block;
+}
+
+.brand-name{
+    display: flex;
+    flex-direction: column;
+    margin: -40px 0px 30px 85px;
+    color: white;
+    font-size: 24px;
+    }
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: var(--orange); }
+
+/*Chefs Section*/
+.chefs-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 30px;
+}
+
+.section-label {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section-label span {
+    background-color: #fff3e0;
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 50px;
+}
+
+.section-heading em {
+    font-style: italic;
+    color: var(--orange);
+}
+
+/* Chef Grid */
+.chefs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.chef-card {
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    background-color: var(--white);
+}
+
+.chef-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+.chef-info {
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chef-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.chef-role {
+    font-size: 14px;
+    color: var(--text-gray);
+    font-style: italic;
+}
+
+.chef-social {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.chef-social a {
+    text-decoration: none;
+    color: var(--text-gray);
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.chef-social a:hover { color: var(--orange); }
+
+/* Footer*/
+footer {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    padding: 40px 30px 20px;
+    margin-top: 60px;
+    width: 100%;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+}
+
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--orange);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-col p { 
+    font-size: 14px; 
+    color: #ccc; 
+    line-height: 1.9;
+ }
+.footer-col p b { 
+    color: var(--white);
+}
+
+.social-icons { 
+    display: flex;
+     gap: 12px;
+      margin-top: 5px;
+    }
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: var(--white);
+}
+
+.footer-divider {
+    border: none;
+    border-top: 1px solid #333;
+    max-width: 1100px;
+    margin: 0 auto 15px;
+}
+
+.footer-bottom { 
+    text-align: center;
+     font-size: 13px;
+     color: #aaa;
+     }
+.footer-bottom b {
+     color: var(--white); 
+    }
+
+.scroll-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: var(--orange);
+    color: var(--white);
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background 0.3s;
+    z-index: 999;
+}
+
+.scroll-top:hover {
+     background-color: #e0921a;
+     }
+
+/* MObile Responsive — 768px */
+@media (max-width: 768px) {
+
+    .navbar { 
+        padding: 12px 20px;
+     }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 10px 16px;
+    }
+
+    .nav-links a {
+         font-size: 13px; 
+        }
+
+    .chefs-grid {
+         grid-template-columns: repeat(2, 1fr); 
+        }
+
+    .section-heading { 
+        font-size: 28px;
+     }
+
+    .footer-top {
+         grid-template-columns: 1fr 1fr; 
+         gap: 25px; 
+        }
+}
+
+@media (max-width: 500px) {
+
+    .chefs-grid { grid-template-columns: 1fr; }
+
+    .chef-card img { height: 300px; }
+
+    .footer-top { grid-template-columns: 1fr; }
+}
